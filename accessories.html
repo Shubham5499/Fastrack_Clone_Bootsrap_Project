@@ -1,0 +1,456 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Accessories</title>
+    <link rel="icon" href="Images_watch/Fastracck.webp">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg bg-body-tertiary sticky-top shadow">
+        <div class="container navigationbar">
+            <!-- Brand -->
+            <a class="navbar-brand" href="#">
+                <img src="Images_watch/FASTRACK-Logo-Black.png" alt="Fastrack Logo" class="mainlogo">
+            </a>
+
+            <!-- Mobile menu toggle -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Collapsible content -->
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <!-- Navigation links -->
+                <ul class="navbar-nav mx-auto mb-2 mb-lg-0 d-flex gap-2">
+                    <li class="nav-item">
+                        <a class="nav-link" aria-current="page" href="index.html">HOME</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="swatches.html">SMART WATCHES</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="vyb.html">VYB BY FASTRACK</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="brand.html">OUR BRANDS</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="gift.html">GIFTING</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="accessories.html">ACCESSORIES</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">CONTACT</a>
+                    </li>
+
+                </ul>
+
+                <!-- Icons -->
+                <div class="d-flex navbar-icons-container">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <i class="fa-regular fa-user" data-bs-toggle="modal" data-bs-target="#loginModal"
+                        style="cursor:pointer;"></i>
+                    <i class="fa-regular fa-heart"></i>
+                    <i class="fa-solid fa-bag-shopping"></i>
+                </div>
+            </div>
+        </div>
+    </nav>
+      
+
+     <div class="unique col-12 text-center py-4">
+        <h3>Accessories</h3>
+    </div>
+
+
+
+
+    <div class="container-fluid my-4">
+        <div class="row">
+
+            <!-- Sidebar Filters -->
+            <div class="col-12 col-md-3 col-xl-2 mb-4">
+                <div class="accordion" id="filterAccordion">
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#genderFilter">
+                                Gender
+                            </button>
+                        </h2>
+                        <div id="genderFilter" class="accordion-collapse collapse show">
+                            <div class="accordion-body">
+                                <div><input type="checkbox"> Men</div>
+                                <div><input type="checkbox"> Women</div>
+                                <div><input type="checkbox"> Unisex</div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Repeat for other filters -->
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#priceFilter">
+                                Price
+                            </button>
+                        </h2>
+                        <div id="priceFilter" class="accordion-collapse collapse">
+                            <div class="accordion-body">
+                                <div><input type="checkbox"> Under ₹500</div>
+                                <div><input type="checkbox"> ₹500 - ₹1000</div>
+                                <div><input type="checkbox"> Above ₹1000</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Main Product Grid -->
+            <div class="col-12 col-md-9 col-xl-10">
+                <div class="row g-3">
+
+                    <!-- Product Card -->
+                    <div class="col-12 col-md-6 col-xl-3">
+                        <div class="product-card">
+                            <span class="badge-custom">Trending</span>
+                            <img src="Images_watch/acc_1.jpg" alt="Product 1">
+                            <div class="p-3">
+                                <h6>Stylish Watch Strap</h6>
+                                <div class="price">₹525 <span class="old-price">₹695</span> 
+                                    <span class="discount">24% off</span></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-md-6 col-xl-3">
+                        <div class="product-card">
+                            <span class="badge-custom bg-success">New Arrival</span>
+                            <img src="Images_watch/acc_2.jpg" alt="Product 2">
+                            <div class="p-3">
+                                <h6>Beat Perfume for Men</h6>
+                                <div class="price">₹623 <span class="old-price">₹855</span> 
+                                    <span class="discount">27% off</span></div>
+                                        
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-md-6 col-xl-3">
+                        <div class="product-card">
+                            <span class="badge-custom bg-success">New Arrival</span>
+                            <img src="Images_watch/acc_3.jpg" alt="Product 2">
+                            <div class="p-3">
+                                <h6>Perfume for Men</h6>
+                                <div class="price">₹623 <span class="old-price">₹855</span> <span class="discount">27%
+                                        off</span></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-md-6 col-xl-3">
+                        <div class="product-card">
+                            <span class="badge-custom bg-success">New Arrival</span>
+                            <img src="Images_watch/acc_4.jpg" alt="Product 2">
+                            <div class="p-3">
+                                <h6>Perfume for Men</h6>
+                                <div class="price">₹623 <span class="old-price">₹855</span> <span class="discount">27%
+                                        off</span></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-md-6 col-xl-3">
+                        <div class="product-card">
+                            <span class="badge-custom">Trending</span>
+                            <img src="Images_watch/acc_5.jpg" alt="Product 1">
+                            <div class="p-3">
+                                <h6>Cloud carry Laptop Tote in Black</h6>
+                                <div class="price">₹525 <span class="old-price">₹695</span> <span class="discount">24%
+                                        off</span></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-md-6 col-xl-3">
+                        <div class="product-card">
+                            <span class="badge-custom">Trending</span>
+                            <img src="Images_watch/acc_6.jpg" alt="Product 1">
+                            <div class="p-3">
+                                <h6>Legit Perfume for Boys</h6>
+                                <div class="price">₹525 <span class="old-price">₹695</span> <span class="discount">24%
+                                        off</span></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-md-6 col-xl-3">
+                        <div class="product-card">
+                            <span class="badge-custom">Trending</span>
+                            <img src="Images_watch/acc_7.jpg" alt="Product 1">
+                            <div class="p-3">
+                                <h6>Beat 100 Ml Perfume for Girls</h6>
+                                <div class="price">₹525 <span class="old-price">₹695</span> <span class="discount">24%
+                                        off</span></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-md-6 col-xl-3">
+                        <div class="product-card">
+                            <span class="badge-custom">Trending</span>
+                            <img src="Images_watch/acc_8.jpg" alt="Product 1">
+                            <div class="p-3">
+                                <h6>Pulse 100 Ml Perfume for Girls</h6>
+                                <div class="price">₹525 <span class="old-price">₹695</span> <span class="discount">24%
+                                        off</span></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-md-6 col-xl-3">
+                        <div class="product-card">
+                            <span class="badge-custom">Trending</span>
+                            <img src="Images_watch/acc_9.jpg" alt="Product 1">
+                            <div class="p-3">
+                                <h6>Fastrack Gift Pack of 2 For Him</h6>
+                                <div class="price">₹525 <span class="old-price">₹695</span> <span class="discount">24%
+                                        off</span></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-md-6 col-xl-3">
+                        <div class="product-card">
+                            <span class="badge-custom">Trending</span>
+                            <img src="Images_watch/acc_10.jpg" alt="Product 1">
+                            <div class="p-3">
+                                <h6>Fastrack Gift Pack of 3 for Her</h6>
+                                <div class="price">₹525 <span class="old-price">₹695</span> <span class="discount">24%
+                                        off</span></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-md-6 col-xl-3">
+                        <div class="product-card">
+                            <span class="badge-custom">Trending</span>
+                            <img src="Images_watch/acc_11.jpg" alt="Product 1">
+                            <div class="p-3">
+                                <h6>Perfume for Men</h6>
+                                <div class="price">₹525 <span class="old-price">₹695</span> <span class="discount">24%
+                                        off</span></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-md-6 col-xl-3">
+                        <div class="product-card">
+                            <span class="badge-custom">Trending</span>
+                            <img src="Images_watch/acc_12.jpg" alt="Product 1">
+                            <div class="p-3">
+                                <h6>Stylish Watch Strap</h6>
+                                <div class="price">₹525 <span class="old-price">₹695</span> <span class="discount">24%
+                                        off</span></div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Recommended for You -->
+                <h5 class="mt-5">Recommended for You</h5>
+                <div class="row g-3">
+
+                    <div class="col-12 col-md-6 col-xl-3">
+                        <div class="product-card">
+                            <span class="badge-custom bg-danger">Best Seller</span>
+                            <img src="Images_watch/acc_13.jpg" alt="Watch 1">
+                            <div class="p-3">
+                                <h6>Sachel in Black</h6>
+                                <div class="price">₹2999 <span class="old-price">₹4999</span> <span class="discount">40%
+                                        off</span></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-md-6 col-xl-3">
+                        <div class="product-card">
+                            <span class="badge-custom bg-success">New Arrival</span>
+                            <img src="Images_watch/acc_14.jpg" alt="Watch 2">
+                            <div class="p-3">
+                                <h6>Perfume For Men</h6>
+                                <div class="price">₹399 <span class="old-price">₹799</span> <span class="discount">50%
+                                        off</span></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-md-6 col-xl-3">
+                        <div class="product-card">
+                            <span class="badge-custom bg-success">New Arrival</span>
+                            <img src="Images_watch/acc_15.jpg" alt="Watch 2">
+                            <div class="p-3">
+                                <h6>Fastrack Style Scahcel in Balck and White</h6>
+                                <div class="price">₹2999 <span class="old-price">₹5999</span> <span class="discount">50%
+                                        off</span></div>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <div class="col-12 col-md-6 col-xl-3">
+                        <div class="product-card">
+                            <span class="badge-custom bg-success">New Arrival</span>
+                            <img src="Images_watch/acc_16.jpg" alt="Watch 2">
+                            <div class="p-3">
+                                <h6>Pulse Perfume For Girls</h6>
+                                <div class="price">₹499 <span class="old-price">₹699</span> <span class="discount">50%
+                                        off</span></div>
+                            </div>
+                        </div>
+                    </div>
+
+
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- footer section -->
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <!-- Logo & Social -->
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="text-center text-md-start">
+                        <!-- Logo placeholder - replace with actual Fastrack logo -->
+                        <div class="mb-3">
+                            <img src="Images_watch/lastfastrack.svg" alt="" class="lastfastrack">
+                        </div>
+                        <div class="social-icons d-flex justify-content-center justify-content-md-start">
+                            <i class="fab fa-facebook-f"></i>
+                            <i class="fab fa-instagram"></i>
+                            <i class="fab fa-youtube"></i>
+                            <i class="fab fa-pinterest-p"></i>
+                            <i class="fab fa-twitter"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Customer Service -->
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h5>CUSTOMER SERVICE</h5>
+                    <ul class="footer-link-list">
+                        <li><a href="#">Payment Options</a></li>
+                        <li><a href="#">Track Order</a></li>
+                        <li><a href="#">Find a Store</a></li>
+                        <li><a href="#">Encircle Program</a></li>
+                    </ul>
+
+                    <!-- Contact Us in same column -->
+                    <div class="mt-4">
+                        <h6>CONTACT US</h6>
+                        <div class="contact-info">
+                            <p>1800-266-0123</p>
+                            <p>customercare@titan.co.in</p>
+                            <p><a href="#">FAQs</a></p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Policies -->
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h5>POLICIES</h5>
+                    <ul class="footer-link-list">
+                        <li><a href="#">Brand Protection</a></li>
+                        <li><a href="#">Cancellation</a></li>
+                        <li><a href="#">Shipping</a></li>
+                        <li><a href="#">Warranty Policies</a></li>
+                    </ul>
+                </div>
+
+                <!-- About -->
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h5>ABOUT FASTRACK</h5>
+                    <ul class="footer-link-list">
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Help & Contact</a></li>
+                        <li><a href="#">Careers</a></li>
+                    </ul>
+                </div>
+
+                <!-- App & Help -->
+                <div class="col-lg-3 col-md-12 mb-4">
+                    <h5>DOWNLOAD THE TITAN APP</h5>
+                    <div class="app-badges d-flex justify-content-center  text-center align-items-center">
+                        <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg"
+                            alt="App Store">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg"
+                            alt="Google Play">
+                    </div>
+
+                    <h6>NEED HELP?</h6>
+                    <p class="text-center"><a href="#" class="whatsapp-link">Chat with us on WhatsApp</a></p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Terms & Privacy -->
+        <div class="terms-links">
+            <div class="container">
+                <p class="mb-0">
+                    <a href="#" class="me-3">Terms and Conditions</a> |
+                    <a href="#" class="ms-3">Privacy Policy</a>
+                </p>
+            </div>
+        </div>
+
+        <!-- Footer Bottom -->
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-md-8 mb-3 mb-md-0">
+                        <div class="payment-icons mb-2 ">
+                            <img src="Images_watch/visa.svg" alt="Visa" class="footericon">
+                            <img src="Images_watch/payicon.svg" alt="Mastercard" class="footericon">
+                            <img src="Images_watch/paypal.svg" alt="PayPal" class="footericon">
+                            <img src="Images_watch/mastroicon.svg" alt="Maestro" class="footericon">
+                            <img src="Images_watch/rupay.svg" alt="RuPay" class="footericon">
+                            <img src="Images_watch/axsis bank.svg" alt="Axis Bank" class="footericon1">
+                            <img src="Images_watch/icicbank.svg" alt="ICICI Bank" class="footericon1">
+                            <img src="Images_watch/club icon.svg" alt="Diners Club" class="footericon1">
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <p class="copyright mb-0">© 2025 Titan Company Limited. All Rights Reserved.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-kenU1KFdBIe4zVF0s0G1M5b4hcpxyD9F7jL+jjXkk+Q2h455rYXK/7HAuoJl+0I4" crossorigin="anonymous">
+        </script>
+</body>
+
+</html>
